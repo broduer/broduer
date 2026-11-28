@@ -17,7 +17,7 @@
     with the idea of <b>improving</b> himself and wants a <b>platform</b> to 
     <b>grow</b> <img src="https://github.com/broduer/broduer/blob/master/Assets/Rocket.gif" width="18px">and 
     <b>excel.</b> <img src="https://github.com/broduer/broduer/blob/master/Assets/Medal.gif" width="20px">
-    Proudly use [FreeBuff](https://freebuff.com/?ref=ref-cb3e9296-9e72-4a36-bbe0-84e9d4c69e7d&via=rewards_link)
+    Proudly use <a href="https://freebuff.com/?ref=ref-cb3e9296-9e72-4a36-bbe0-84e9d4c69e7d&via=rewards_link"> <b>FreeBuff</b></a>
   </em>  
 </p>
 
